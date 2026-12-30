@@ -4,9 +4,9 @@ body { margin: 0; background: var(--bg); color: var(--ink); font: 1.06rem/1.65 -
 .wrap { max-width: 1024px; margin: 0 auto; padding: 0 20px; }
 a { color: inherit; }
 a:focus-visible, .shots:focus-visible { outline: 3px solid var(--hot); outline-offset: 3px; }
-nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 0; }
+nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 0; }
 nav a { text-decoration: none; }
-.brand { font-weight: 700; letter-spacing: 0.04em; }
+.brand img { display: block; height: 68px; width: auto; }
 .all { color: var(--soft); font-size: 0.95rem; }
 .all:hover { color: var(--ink); }
 h1, h2 { font-family: var(--head); font-weight: var(--weight); line-height: calc(1.12 + (1 - var(--size, 1)) * .9); margin: 0; text-wrap: balance; font-variant-ligatures: none; }
