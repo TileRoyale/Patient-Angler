@@ -65,8 +65,11 @@
       display: inline-block; padding: 9px 16px; border-radius: 10px;
       background: var(--navy); color: #fff; text-decoration: none; font-size: 0.9rem; font-weight: 600;
     }
+    .about-game { background: transparent; color: var(--navy); box-shadow: inset 0 0 0 1.5px var(--navy); }
+    .about-game:hover { background: var(--line); }
+    a.game-head { text-decoration: none; color: inherit; }
     .store:hover { background: var(--navy-2); }
-    .game.soon { align-items: center; justify-content: center; text-align: center; color: var(--muted); border-style: dashed; background: transparent; box-shadow: none; min-height: 200px; }
+    .game.soon { align-items: center; justify-content: center; text-align: center; color: var(--muted); border-style: dashed; background: transparent; box-shadow: none; grid-column: 1 / -1; }
 
     .about { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
     .about p { max-width: 640px; color: var(--ink); margin: 0; }
@@ -87,7 +90,6 @@
       nav ul { gap: 14px; }
       .hero { padding: 40px 0 56px; }
       section { padding: 48px 0; }
-      .game.soon { min-height: 90px; }
     }
   </style>
 </head>
@@ -113,20 +115,49 @@
     <section id="games">
       <div class="wrap">
         <h2>Our games</h2>
-        <p class="lead">Available on iPhone, iPad and Android.</p>
+        <p class="lead">Available on Android. Patient Angler is also on iPhone and iPad.</p>
         <div class="games">
           <article class="game">
-            <div class="game-head">
+            <a class="game-head" href="patient-angler/">
               <img src="patient-angler-icon.png" alt="Patient Angler: Idle Fishing app icon">
               <div>
                 <h3>Patient Angler: Idle Fishing</h3>
                 <p class="genre">Idle fishing</p>
               </div>
-            </div>
+            </a>
             <p>Cast, catch and grow your fishing empire from a quiet pond to the deepest waters of the abyss.</p>
             <div class="stores">
               <a class="store" href="https://apps.apple.com/app/id6815526962">App Store</a>
               <a class="store" href="https://play.google.com/store/apps/details?id=com.henlygames.patientangler">Google Play</a>
+              <a class="store about-game" href="patient-angler/">About the game</a>
+            </div>
+          </article>
+          <article class="game">
+            <a class="game-head" href="devour-the-deep/">
+              <img src="devour-the-deep/icon.webp" alt="Devour the Deep: Eat &amp; Grow app icon">
+              <div>
+                <h3>Devour the Deep: Eat &amp; Grow</h3>
+                <p class="genre">Eat and grow</p>
+              </div>
+            </a>
+            <p>Start as a single cell, eat, grow through 600 sea creatures and rule the deep.</p>
+            <div class="stores">
+              <a class="store" href="https://play.google.com/store/apps/details?id=com.henlygames.devourthedeep">Google Play</a>
+              <a class="store about-game" href="devour-the-deep/">About the game</a>
+            </div>
+          </article>
+          <article class="game">
+            <a class="game-head" href="ore-we-go/">
+              <img src="ore-we-go/icon.webp" alt="Ore We Go app icon">
+              <div>
+                <h3>Ore We Go</h3>
+                <p class="genre">Merge and build</p>
+              </div>
+            </a>
+            <p>Land on an unknown planet, merge what your miners dig up and clear the fog.</p>
+            <div class="stores">
+              <a class="store" href="https://play.google.com/store/apps/details?id=com.henlygames.orewego">Google Play</a>
+              <a class="store about-game" href="ore-we-go/">About the game</a>
             </div>
           </article>
           <div class="game soon">More games in development.</div>
